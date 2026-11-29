@@ -1,0 +1,12 @@
+[book]
+title = "Ngôn ngữ lập trình Rust (bản dịch tiếng Việt)"
+authors = ["Steve Klabnik", "Carol Nichols", "Chris Krycho", "Rust Community"]
+language = "vi"
+src = "."
+
+[build]
+build-dir = "_book"
+create-missing = false
+
+[output.html]
+git-repository-url = "https://github.com/hiepns-vci/rust-book-vi"
