@@ -1,0 +1,5 @@
+# Chương 7: Kết quả một phần
+
+Đôi khi bạn không cần toàn bộ kết quả của một truy vấn SQL mà chỉ cần vài hàng đầu tiên, ví dụ để chỉ hiển thị mười tin nhắn gần đây nhất. Trong trường hợp này, việc cho phép người dùng duyệt các tin nhắn cũ hơn cũng rất phổ biến, bằng điều hướng phân trang truyền thống hoặc biến thể “cuộn vô hạn” hiện đại hơn. Tuy nhiên, các truy vấn SQL liên quan dùng cho chức năng này có thể gây ra những vấn đề nghiêm trọng về hiệu năng nếu *tất cả* tin nhắn đều phải được sắp xếp để tìm ra những tin nhắn gần đây nhất. Vì vậy, `order by` pipelined là một phương tiện tối ưu hóa rất mạnh cho các truy vấn như vậy.
+
+Chương này trình bày cách sử dụng `order by` pipelined để truy xuất hiệu quả các kết quả một phần. Mặc dù cú pháp của những truy vấn này khác nhau giữa các database, chúng vẫn thực thi truy vấn theo cách rất giống nhau. Một lần nữa, điều này cho thấy tất cả chúng đều mặc quần từng ống một.
